@@ -1,0 +1,48 @@
+# ---- Build output (created by `make`, removed by `make clean`) ----
+build/
+bin/
+*.o
+*.d
+*.a
+*.so
+
+# ---- Runtime data (created by init_data / the server) ----
+# data/ itself stays in git through data/.gitkeep
+data/*.dat
+data/*.seq
+data/*.log
+data/*.lock
+data/*.wal
+data/backup-*/
+data/journal/
+
+# ---- Test and debug leftovers ----
+core
+core.*
+vgcore.*
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+asan.*
+ubsan.*
+*.tmp
+*.orig
+*.rej
+
+# ---- Editor / OS clutter ----
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+# .vscode/c_cpp_properties.json is already tracked and stays tracked
+.vscode/*
+!.vscode/c_cpp_properties.json
+.idea/
+tags
+compile_commands.json
+
+# ---- Docs: only README.md goes to git ----
+*.md
+!README.md

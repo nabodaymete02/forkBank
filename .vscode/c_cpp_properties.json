@@ -1,0 +1,15 @@
+{
+    "configurations": [
+        {
+            "name": "WSL-Ubuntu",
+            "includePath": [
+                "${workspaceFolder}/include",
+                "${workspaceFolder}/src"
+            ],
+            "compilerPath": "C:\\Windows\\System32\\wsl.exe -d Ubuntu -- gcc",
+            "cStandard": "gnu11",
+            "intelliSenseMode": "linux-gcc-x64"
+        }
+    ],
+    "version": 4
+}
