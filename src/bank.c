@@ -192,7 +192,7 @@ void bank_log_audit(BankCtx *ctx, const char *fmt, ...)
 /* ------------------------------------------------------------------ */
 
 static const char *ROLE_MENU =
-    "==== LedgerD Banking Server ====\n"
+    "==== forkBank Banking Server ====\n"
     "Select your role:\n"
     "  1) Customer\n"
     "  2) Bank Employee\n"

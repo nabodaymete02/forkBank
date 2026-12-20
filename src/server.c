@@ -331,7 +331,7 @@ int main(int argc, char **argv)
         exit(EXIT_FAILURE);
     }
 
-    printf("LedgerD server listening on port %d (pid %d)\n", port, getpid());
+    printf("forkBank server listening on port %d (pid %d)\n", port, getpid());
     printf("Press Ctrl+C to stop.\n");
     fflush(stdout);
 

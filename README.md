@@ -1,4 +1,4 @@
-# LedgerD — Multi-Client Banking Server in C
+# forkBank — Multi-Client Banking Server in C
 
 **CS-513 System Software — Mini Project**
 
@@ -137,7 +137,7 @@ that user) or **Exit** (closes the connection).
 ### Project structure
 
 ```
-miniproject/
+forkBank/
 ├── Makefile               make, make init, make debug, make clean
 ├── include/
 │   ├── common.h            Shared constants, every on-disk record layout, protocol codes
